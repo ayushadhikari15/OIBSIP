@@ -57,4 +57,4 @@ A dedicated B.Tech student and software development enthusiast with a practical 
 
 🌐 LinkedIn: https://www.linkedin.com/in/ayush-adhikari/
 
-💻 GitHub: ayushadhikari15
+💻 GitHub: https://github.com/ayushadhikari15
